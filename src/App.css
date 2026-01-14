@@ -1,0 +1,38 @@
+
+body{
+  background-color:antiquewhite;
+  color: rgb(119, 131, 63);
+  
+}
+
+header{
+  background-color:bisque;
+  width: 1520px;
+  align-items: center;
+}
+.encabezado{
+  color: rgb(56, 56, 34);
+  font-size: 50px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.form1{
+  align-items: center;
+  justify-items: center;
+  background-color: rgb(195, 190, 190);
+  color: black;
+  width: 350px;
+
+}
+.form1 > * {
+  margin-bottom: px;
+}
+.form2{
+  align-items: center;
+  justify-items: center;
+  background-color: rgb(195, 190, 190);
+  color: black;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
